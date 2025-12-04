@@ -140,7 +140,7 @@ Así pensaría que se dividen esos datos en el tamagochi y que beneficia el rend
 
 ## 9. Criterio para decidir qué va en MongoDB y qué va en Redis
 
-Para diseñar esta base de datos [Texto del enlace](santiago_GPS_Masc.mongodb)
+Para diseñar esta base de datos [santiago_GPS_Masc](santiago_GPS_Masc.mongodb)
  aplique el siguiente criterio:
 
 **MongoDB:** se usa para datos persistentes, estructurados y con historial. Todo lo que necesita almacenamiento a largo plazo y relaciones entre entidades se guarda aquí.
@@ -171,4 +171,4 @@ Después de trabajar con ambos motores:
 **En resumen**, MongoDB sirve como base de datos principal para almacenamiento persistente y análisis, mientras que Redis funciona como complemento que acelera operaciones críticas y maneja datos efímeros o de alta frecuencia.
 ---
 
-Base de Datos creada con el caso de uso: [Texto del enlace](santiago_GPS_Masc.mongodb)
+Base de Datos creada con el caso de uso: [santiago_GPS_Masc](santiago_GPS_Masc.mongodb)
