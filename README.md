@@ -168,7 +168,8 @@ Después de trabajar con ambos motores:
 - Gestionar un ranking de actividad de mascotas para obtener top N rápidamente.
 - Saber qué dispositivos están activos en un momento dado.
 
-**En resumen**, MongoDB sirve como base de datos principal para almacenamiento persistente y análisis, mientras que Redis funciona como complemento que acelera operaciones críticas y maneja datos efímeros o de alta frecuencia.
+Básicamente Mongo sirve como base de datos principal para almacenamiento que no cambia con frecuencia, mientras que Redis funciona como complemento que acelera operaciones más complejas y maneja datos de alta frecuencia.
+
 ---
 
 Base de Datos creada con el caso de uso: [santiago_GPS_Masc](santiago_GPS_Masc.mongodb)
